@@ -69,8 +69,8 @@ export default function ProjectTabuletta(){return <article className="ptb">
    <div className="ptb__section-head"><p className="ptb__eyebrow">Рабочий сценарий</p><h2>У каждого рецепта — следующий шаг</h2></div>
    <ol className="ptb__flow"><li><strong>Добавить</strong><p>Пациент, препарат, дозировка и дата окончания.</p></li><li><strong>Напомнить</strong><p>За 21 день задача появляется в общем чате.</p></li><li><strong>Взять в работу</strong><p>Коллеги видят ответственного и общий статус.</p></li><li><strong>Продлить</strong><p>Новая дата запускает следующий цикл.</p></li></ol>
    <div className="ptb__screens">
-    <figure><img src={`${base}form.webp`} width="395" height="947" loading="lazy" alt="Форма добавления назначения: пациент, препарат, дозировка и дата"/><figcaption>Ввод назначения в Mini App. Ожидающие отправки данные сохраняются на устройстве.</figcaption></figure>
-    <figure><img src={`${base}chat.webp`} width="410" height="1000" loading="lazy" alt="Демонстрация уведомления бота и статуса ответственного в общем чате"/><figcaption>Макет сообщения в общем чате: одна задача и видимый всей команде ответственный.</figcaption></figure>
+    <figure><div className="ptb__phone"><span className="ptb__phone-camera" aria-hidden="true"/><div className="ptb__phone-screen"><img src={`${base}form.webp`} width="395" height="947" loading="lazy" alt="Форма добавления назначения: пациент, препарат, дозировка и дата"/></div><span className="ptb__phone-home" aria-hidden="true"/></div><figcaption>Ввод назначения в Mini App. Ожидающие отправки данные сохраняются на устройстве.</figcaption></figure>
+    <figure><div className="ptb__phone"><span className="ptb__phone-camera" aria-hidden="true"/><div className="ptb__phone-screen"><img src={`${base}chat.webp`} width="410" height="1000" loading="lazy" alt="Демонстрация уведомления бота и статуса ответственного в общем чате"/></div><span className="ptb__phone-home" aria-hidden="true"/></div><figcaption>Макет сообщения в общем чате: одна задача и видимый всей команде ответственный.</figcaption></figure>
    </div>
   </section>
   <section className="ptb__section">
