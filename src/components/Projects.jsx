@@ -224,7 +224,7 @@ const Projects = () => {
             
                     {/* Видео или превью справа */}
                     <div className={styles.descRight}>
-                      {project.image ? (<img src={project.image} alt="Интерфейс Tabuletta на демонстрационных данных" style={{width:"100%",height:"100%",objectFit:"cover",objectPosition:"top"}} loading="lazy" />) : project.video ? (
+                      {project.image ? (<img src={project.image} alt="Интерфейс Tabuletta на демонстрационных данных" className={styles.inlineVideo} style={{objectPosition:"top"}} loading="lazy" />) : project.video ? (
                         <video
                           ref={el => void (videoRefs.current[i] = el)}
                           src={project.video}
