@@ -7,6 +7,16 @@ import { FiArrowUpRight, FiArrowRight } from 'react-icons/fi';
 
 const projects = [
   {
+    title: 'Tabuletta — рецептурный контроль',
+    year: '2026',
+    description: 'Заказной Telegram Mini App и бот для хосписа и дома престарелых. Автоматические напоминания о продлении рецептов, ответственные и повторные циклы. Vercel, Apps Script и Google Sheets — без отдельного платного сервера.',
+    tags: ['Telegram Mini App', 'Node.js', 'Google Apps Script'],
+    link: '/projects/tabuletta',
+    image: '/images/tabuletta-overview.webp',
+    placeholder: '#262626',
+    slug: 'tabuletta',
+  },
+  {
     title: 'VetRemote — CRM-система',
     year: '2026',
     description: 'Рабочая CRM для ветеринарных врачей: картотека пациентов, календарь приёмов, конструктор анкет и авто-напоминания. Дизайн, весь фронтенд, схема БД, авторизация и архитектура — моя работа. Мультитенантность, 17 моделей, zero-downtime миграции.',
@@ -214,7 +224,7 @@ const Projects = () => {
             
                     {/* Видео или превью справа */}
                     <div className={styles.descRight}>
-                      {project.video ? (
+                      {project.image ? (<img src={project.image} alt="Интерфейс Tabuletta на демонстрационных данных" style={{width:"100%",height:"100%",objectFit:"cover",objectPosition:"top"}} loading="lazy" />) : project.video ? (
                         <video
                           ref={el => void (videoRefs.current[i] = el)}
                           src={project.video}
