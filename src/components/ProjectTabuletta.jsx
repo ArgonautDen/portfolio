@@ -54,7 +54,7 @@ export default function ProjectTabuletta(){return <article className="ptb">
     <p className="ptb__lead">Telegram Mini App и бот для хосписа и дома престарелых. Помогает медицинской команде вовремя продлевать рецепты и видеть, кто отвечает за задачу.</p>
     <p className="ptb__hero-note">От добавления назначения до следующего цикла продления — в одном рабочем процессе.</p>
    </div>
-   <figure className="ptb__hero-screen"><img src={`${base}overview.webp`} alt="Демонстрационный список назначений в Tabuletta" width="1272" height="1793" fetchPriority="high"/><figcaption>Mini App · демонстрационные данные</figcaption></figure>
+   <figure className="ptb__hero-screen"><div className="ptb__phone"><span className="ptb__phone-camera" aria-hidden="true"/><div className="ptb__phone-screen"><img src={`${base}list.webp`} alt="Демонстрационный список назначений в Tabuletta" width="402" height="1183" fetchPriority="high"/></div><span className="ptb__phone-home" aria-hidden="true"/></div><figcaption>Mini App · демонстрационные данные</figcaption></figure>
   </header>
   <div className="ptb__facts">
    <div><strong>21 день</strong><span>до окончания рецепта — начало напоминаний</span></div>
